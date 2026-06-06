@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Christian Lloyd A. Sarte</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- TOGGLE BUTTON -->
+  <button class="toggle-btn" id="toggleBtn" aria-label="Toggle sidebar">☰</button>
+
+  <!-- OVERLAY (mobile) -->
+  <div class="sidebar-overlay" id="overlay"></div>
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar">
+    <div class="avatar">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.5">
+        <circle cx="12" cy="8" r="4"/>
+        <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+      </svg>
+    </div>
+    <div class="sidebar-name">Christian Lloyd A. Sarte</div>
+    <div class="sidebar-role">Computer Engineer Student</div>
+    <p class="sidebar-bio">
+      Hi, my name is Christian Lloyd A. Sarte. I am a student at the University
+      of Bohol and currently a first year student studying Computer Engineering.
+      I enjoy learning how technology works and what I am able to create with it.
+    </p>
+    <nav>
+      <div class="nav-label">Navigate</div>
+      <a class="nav-link active" data-target="about">      <span class="nav-dot"></span><span class="nav-link-text">About</span></a>
+      <a class="nav-link"        data-target="skills">     <span class="nav-dot"></span><span class="nav-link-text">Skills</span></a>
+      <a class="nav-link"        data-target="projects">   <span class="nav-dot"></span><span class="nav-link-text">Projects</span></a>
+      <a class="nav-link"        data-target="experience"> <span class="nav-dot"></span><span class="nav-link-text">Experience</span></a>
+      <a class="nav-link"        data-target="education">  <span class="nav-dot"></span><span class="nav-link-text">Education</span></a>
+      <a class="nav-link"        data-target="contact">    <span class="nav-dot"></span><span class="nav-link-text">Contact</span></a>
+    </nav>
+    <div class="sidebar-socials">
+      <a href="https://github.com/ChristianSarte" class="social-btn" title="GitHub">GH</a>
+      <a href="#" class="social-btn" title="Gmail">@</a>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content" id="mainContent">
+    <div class="content-wrapper">
+
+      <!-- ABOUT -->
+      <section class="page active" id="about">
+        <div class="hero-greeting">Hello, I'm</div>
+        <h1>Christian Lloyd A. <span>Sarte</span></h1>
+        <p class="hero-desc">
+          A passionate Computer Engineering student with a love for building
+          things that live on the internet — from systems to interfaces.
+        </p>
+        <div class="hero-btns">
+          <a class="btn btn-primary nav-link" data-target="projects">View My Work →</a>
+          <a class="btn btn-outline  nav-link" data-target="contact">Get In Touch</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat">
+            <div class="stat-num">02</div>
+            <div class="stat-label">Projects done</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">01</div>
+            <div class="stat-label">Years exp.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="page" id="skills">
+        <div class="section-header">
+          <span class="section-tag">Skills</span>
+          <div class="section-line"></div>
+        </div>
+        <h2>What I Know</h2>
+        <p class="section-sub">Tools, technologies, and disciplines I work with.</p>
+        <div class="skills-categories">
+          <div>
+            <div class="skill-category-name">Coding Languages</div>
+            <div class="skill-pills">
+              <span class="pill">CSS</span>
+              <span class="pill">Java</span>
+              <span class="pill">Python</span>
+            </div>
+          </div>
+          <div>
+            <div class="skill-category-name">Tools &amp; Software</div>
+            <div class="skill-pills">
+              <span class="pill">Visual Studio</span>
+              <span class="pill">Tool 2</span>
+              <span class="pill">Tool 3</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="page" id="projects">
+        <div class="section-header">
+          <span class="section-tag">Projects</span>
+          <div class="section-line"></div>
+        </div>
+        <h2>Selected Work</h2>
+        <p class="section-sub">Things I've built and shipped.</p>
+        <div class="projects-grid">
+          <a href="#" class="project-card">
+            <div class="project-card-top">
+              <div class="project-icon">🚀</div>
+              <div class="project-arrow">↗</div>
+            </div>
+            <div class="project-title">Pharmacy System</div>
+            <div class="project-desc">Inventory Management System designed to modernize pharmacy operations.</div>
+            <div class="project-tech">
+              <span class="tech-tag">Management</span>
+              <span class="tech-tag">Supply</span>
+            </div>
+          </a>
+          <a href="#" class="project-card">
+            <div class="project-card-top">
+              <div class="project-icon">🗓️</div>
+              <div class="project-arrow">↗</div>
+            </div>
+            <div class="project-title">Online Booking System</div>
+            <div class="project-desc">Customer Booking and Management System that manages all customers and schedules of their check-in and check-out.</div>
+            <div class="project-tech">
+              <span class="tech-tag">Management</span>
+              <span class="tech-tag">Accounting</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="page" id="experience">
+        <div class="section-header">
+          <span class="section-tag">Experience</span>
+          <div class="section-line"></div>
+        </div>
+        <h2>Where I've Worked</h2>
+        <p class="section-sub">My professional journey so far.</p>
+        <div class="exp-list">
+          <div class="exp-card">
+            <div>
+              <div class="exp-role">N/A</div>
+              <div class="exp-company">N/A</div>
+            </div>
+            <div class="exp-date">Present</div>
+            <div class="exp-desc">Journey still being made.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="page" id="education">
+        <div class="section-header">
+          <span class="section-tag">Education</span>
+          <div class="section-line"></div>
+        </div>
+        <h2>Background</h2>
+        <p class="section-sub">Where I've studied and grown.</p>
+        <div class="edu-list">
+          <div class="edu-card">
+            <div class="edu-icon">🎓</div>
+            <div>
+              <div class="edu-degree">Science, Technology, Engineering, and Mathematics (STEM)</div>
+              <div class="edu-school">Holy Name University · Tagbilaran City</div>
+            </div>
+            <div class="edu-year">2015 – 2019</div>
+          </div>
+          <div class="edu-card">
+            <div class="edu-icon">📜</div>
+            <div>
+              <div class="edu-degree">Bachelor of Science in Computer Engineering</div>
+              <div class="edu-school">University of Bohol</div>
+            </div>
+            <div class="edu-year">2022 – Current</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="page" id="contact">
+        <div class="section-header">
+          <span class="section-tag">Contact</span>
+          <div class="section-line"></div>
+        </div>
+        <h2>Let's Connect</h2>
+        <p class="section-sub">Open to opportunities, collaborations, or just a chat.</p>
+        <div class="contact-grid">
+          <a href="mailto:becotsarte32@email.com" class="contact-card">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">becotsarte32@email.com</div>
+            </div>
+          </a>
+          <a href="https://github.com/ChristianSarte" class="contact-card">
+            <div class="contact-icon">🐙</div>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <div class="contact-value">github.com/ChristianSarte</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <footer>© 2026 Christian Lloyd A. Sarte</footer>
+
+    </div><!-- /content-wrapper -->
+  </main>
+
+  <script>
+    const sidebar   = document.getElementById('sidebar');
+    const overlay   = document.getElementById('overlay');
+    const toggleBtn = document.getElementById('toggleBtn');
+    const main      = document.getElementById('mainContent');
+    const isMobile  = () => window.innerWidth <= 768;
+
+    /* ── PAGE SWITCHING ── */
+    function showPage(target) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+      const page = document.getElementById(target);
+      if (page) {
+        page.classList.add('active');
+        main.scrollTop = 0;
+      }
+      document.querySelectorAll(`.nav-link[data-target="${target}"]`).forEach(l => l.classList.add('active'));
+    }
+
+    document.addEventListener('click', e => {
+      const el = e.target.closest('[data-target]');
+      if (!el) return;
+      e.preventDefault();
+      showPage(el.dataset.target);
+      if (isMobile()) closeSidebar();
+    });
+
+    /* ── SIDEBAR OPEN / CLOSE ── */
+    function openSidebar() {
+      sidebar.classList.add('mobile-open');
+      overlay.classList.add('visible');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeSidebar() {
+      sidebar.classList.remove('mobile-open');
+      overlay.classList.remove('visible');
+      document.body.style.overflow = '';
+    }
+
+    overlay.addEventListener('click', closeSidebar);
+
+    toggleBtn.addEventListener('click', () => {
+      if (isMobile()) {
+        sidebar.classList.contains('mobile-open') ? closeSidebar() : openSidebar();
+      } else {
+        const collapsed = sidebar.classList.toggle('collapsed');
+        document.body.classList.toggle('sidebar-collapsed', collapsed);
+        toggleBtn.textContent = collapsed ? '»' : '☰';
+        localStorage.setItem('sidebarCollapsed', collapsed);
+      }
+    });
+
+    /* ── RESTORE COLLAPSED STATE (desktop only) ── */
+    if (!isMobile() && localStorage.getItem('sidebarCollapsed') === 'true') {
+      sidebar.classList.add('collapsed');
+      document.body.classList.add('sidebar-collapsed');
+      toggleBtn.textContent = '»';
+    }
+
+    /* ── HANDLE RESIZE ── */
+    window.addEventListener('resize', () => {
+      if (!isMobile()) closeSidebar();
+    });
+  </script>
+
+</body>
+</html>
